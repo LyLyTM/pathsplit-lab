@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pathsplit-lab"
+version = "0.1.0"
+description = "Mo phong dinh ly chia doi duong dai nhat: moi do thi path number q chia duoc thanh hai phan pn <= ceil(q/2), oracle DP bitmask, cau truc chung minh (lop BFS, chu trinh dinh kem) va heuristic"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["pathsplit_lab"]
